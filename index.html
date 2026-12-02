@@ -1,15 +1,131 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Formulario de Cadstro</title>
+    <title>Formulário de Cadastro</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="etapasCadastro">
+    <header>
+        <h1>Bem-vindo ao Formulário de Cadastro</h1>
+        <nav aria-label="Etapas de cadastros">
+            <ol>
+                <li>Dados Pessoais</li>
+                <li>Endereço</li>
+                <li>Confirmação</li>
+            </ol>
+        </nav>
+    </header>
+    </div>
+
+
+    <main>
+            <form id="cadastroForm">
     <!-- DADOS PESSOAIS -->
+<section id="etapa1">   
+    <h1>Formulário de Cadastro</h1>
+<p>Por favor, preencha todos os campos abaixo:</p>
 
-    <h1>Nome Completo</h1>
 
+<div class="dadosPessoais">
+    <div class="campo">
+    <label for="nome">Nome Completo:</label>
+    <input type="text" name="nome" id="nome" placeholder="Digite seu nome completo">
+    </div>
+    <div class="campo">
+    <label for="email">E-mail:</label>
+    <input type="email" name="email" id="email" placeholder="Digite seu e-mail">
+    </div>
+    <div class="campo">
+    <label for="telefone">Telefone:</label> 
+    <input type="tel" name="telefone" id="telefone" placeholder="Digite seu telefone">
+    </div>
+</div>
+    <!-- Botão para avançar para a próxima etapa -->
+</div>
+<div class="acoes">
+    <button id="etapa1btn" onclick="proximo()">Próximo</button>
+</div>
+    </section>
+
+    <!-- DADOS DE ENDERECO --> 
+     
+    <section id="etapa2" >
+     <h2>Endereço</h2>
+
+     <div class="campo">
+
+     <label for="CEP">CEP:</label>
+     <input type="text" name="CEP" id="CEP" placeholder="Digite seu CEP">
+     </div>
+
+ <div class="campo">
+     <label for="rua">Rua:</label>
+     <input type="text" name="rua" id="rua" placeholder="Digite seu logradouro">
+     </div>
+
+      <div class="campo">
+
+     <label for="numero">Número:</label>
+     <input type="text" name="numero" id="numero" placeholder="Digite o número da residência">
+     </div> 
+     
+ <div class="campo">
+     <label for="bairro">Bairro:</label>
+     <input type="text" name="bairro" id="bairro" placeholder="Digite seu bairro">
+</div>
+
+     <div class="campo">
+     <label for="cidade">Cidade:</label>   
+    <input type="text" name="cidade" id="cidade" placeholder="Digite sua cidade">   
+</div>
+
+<div class="campo">
+    <label for="estado">Estado:</label>
+    <input type="text" name="estado" id="estado" placeholder="Digite seu estado">
+</div>
+
+
+    <!-- Botão para avançar para a próxima etapa -->
+<div class="acoes">
+    <button id="etapa2btn" onclick="proximo()">Próximo</button> 
+    </section>">  
+</div>
+
+    <!-- confirme os dados -->
+
+    <section id="etapa3">
+
+    <h2>Confirme seus dados </h2>
+
+    <div class="confirmacao">
+    <p> Nome: <span id="nomeConfirmado"></span></p> 
+    <p> E-mail: <span id="emailConfirmado"></span></p>
+    <p> Telefone: <span id="telefoneConfirmado"></span></p>
+    <p> CEP: <span id="cepConfirmado"></span> </p>
+    <p> Rua: <span id="ruaConfirmada"></span></p>
+    <p> Número: <span id="numeroConfirmado"></span></p>
+    <p> Bairro: <span id="bairroConfirmado"></span></p>
+    <p> Cidade: <span id="cidadeConfirmada"></span></p>
+    <p> Estado: <span id="estadoConfirmado"></span></p>
+    </div>
+
+
+
+    <!-- Botão para confirmar os dados -->
+     <div class="acoes">
+    <button id="confirmacao" onclick="confirmarDados()">Confirmar</button>   
+     </div>   
+    </section>
+    </form>
+    </main>
+
+   
+
+<script src="script.js"></script>
     
 </body>
 </html>
